@@ -1,0 +1,33 @@
+@import 'tailwindcss';
+
+:root {
+  --safe-top: env(safe-area-inset-top);
+  --safe-bottom: env(safe-area-inset-bottom);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #f7f7f2;
+  color: #1c1f1d;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+}
+
+input,
+select,
+button {
+  font: inherit;
+}
+
+/* iOS zoomt bei Fokus in Felder < 16px */
+input,
+select {
+  font-size: 16px;
+}
